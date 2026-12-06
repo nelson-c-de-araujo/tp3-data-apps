@@ -32,7 +32,7 @@ Foi desenvolvido um **agente inteligente conversacional** com interface web em *
 
 ## 3. Casos de Uso Testados e Resultados Observados
 
-Foi adicionado um print com a utilização da ferramenta via streamlit.
+Foi adicionado um PDF com a utilização da ferramenta via Streamlit.
 
 ---
 
