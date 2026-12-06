@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+langchain-community
+pandas
+python-dotenv
+streamlit
